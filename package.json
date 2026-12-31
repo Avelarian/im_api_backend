@@ -17,11 +17,11 @@
   "dependencies": {
     "algoliasearch": "^4.9.1",
     "cors": "^2.8.5",
-    "express": "^4.17.1",
+    "express": "^4.22.0",
     "faker": "^5.5.3",
     "mustache": "^4.2.0",
-    "nodemailer": "2.1.0",
-    "sequelize": "^6.6.2",
+    "nodemailer": "10.1.4",
+    "sequelize": "^6.37.8",
     "sqlite3": "^5.0.2"
   },
   "devDependencies": {
